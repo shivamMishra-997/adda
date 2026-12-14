@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adda &amp; Golpo | Bengali Cafe &amp; Restaurant, Agartala</title>
+<meta name="claude:search" content="Website for Adda &amp; Golpo, a Bengali cafe and restaurant inside the TRTC Bus Stand in Krishna Nagar, Agartala. Browse the full menu with prices, a dish gallery, and play tic-tac-toe, 2048, checkers or ping pong. Retro neo-brutalist look in beige, red and yellow, like a printed menu card.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@600;700&family=DM+Sans:wght@400;500;700&family=Noto+Sans+Bengali:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1E3C3;--ink:#151513;--red:#D80000;--org:#EC6705;--yel:#FFCE0A;--plum:#2C133E;--navy:#1E2069;--cr:#FFFABA;--sh:6px 6px 0 var(--ink);--e:cubic-bezier(.22,1,.36,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:0}a,button{transition:background-color .6s var(--e),color .6s var(--e),box-shadow .6s var(--e),transform .6s var(--e),border-color .6s var(--e)}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font:clamp(16px,.5vw + 11px,20px)/1.55 Satoshi,'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+@keyframes rise{from{opacity:0;translate:0 24px}}.rv{opacity:0;translate:0 28px;transition:opacity .6s var(--e),translate .6s var(--e)}.rv.in{opacity:1;translate:0 0}.sw{animation:rise .6s var(--e)}
+.bn{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.03em;line-height:.95}
+.sc{font-family:'Dancing Script',cursive;font-weight:700}
+.bg{font-family:'Noto Sans Bengali',sans-serif}
+:focus-visible{outline:3px dashed var(--navy);outline-offset:3px}.dk :focus-visible,#home :focus-visible{outline-color:var(--yel)}
+.btn{display:inline-block;font:700 16px 'DM Sans',sans-serif;padding:12px 22px;border:3px solid var(--ink);border-radius:16px;background:var(--yel);color:var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;text-decoration:none}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink);transition-duration:.15s}
+.btn.r{background:var(--red);color:var(--cr)}.btn.c{background:var(--cr)}.btn.o{background:var(--org)}
+.dock{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);translate:-50% 0;z-index:40;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 24px)}
+.bar{pointer-events:auto;display:flex;align-items:center;gap:16px;background:var(--cr);border:3px solid var(--ink);border-radius:22px;box-shadow:var(--sh);padding:8px 10px 8px 18px}
+.logo{font-size:30px;text-decoration:none;color:var(--ink)}.logo span{font-size:28px;color:var(--red)}
+.hb{width:46px;height:46px;border:3px solid var(--ink);border-radius:14px;background:var(--yel);display:grid;place-content:center;gap:5px;cursor:pointer;padding:0}
+.hb span{display:block;width:22px;height:3px;background:var(--ink);border-radius:2px;transition:transform .6s var(--e),opacity .6s var(--e)}
+.hb[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}.hb[aria-expanded=true] span:nth-child(2){opacity:0}.hb[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.pop{display:grid;gap:6px;background:var(--cr);border:3px solid var(--ink);border-radius:22px;box-shadow:var(--sh);padding:12px;width:min(86vw,300px);opacity:0;translate:0 16px;scale:.96;visibility:hidden;pointer-events:none;transition:opacity .6s var(--e),translate .6s var(--e),scale .6s var(--e),visibility 0s .6s}
+.pop.open{opacity:1;translate:0 0;scale:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+.pop a{font:400 30px/1 'Bebas Neue',Impact,sans-serif;letter-spacing:.04em;text-decoration:none;color:var(--ink);padding:10px 16px;border-radius:14px;border:3px solid transparent}.pop a:hover,.pop a.on{background:var(--yel);border-color:var(--ink)}
+#home{position:relative;width:100%;aspect-ratio:16/9;display:grid;align-content:center;gap:clamp(10px,1.4vw,22px);padding:clamp(24px,4.5vw,72px) 4vw;color:var(--cr);background:linear-gradient(100deg,rgba(26, 26, 26, 0.418) 10%,rgba(23, 23, 23, 0.495)),var(--hero) center/cover;border-bottom:3px solid var(--ink);overflow:hidden}
+#home::after{content:"";position:absolute;inset:0;background:radial-gradient(var(--ink) 1.2px,transparent 1.7px) 0 0/6px 6px;opacity:.28;pointer-events:none}
+#home>*{position:relative;z-index:1;animation:rise .6s var(--e) both}#home>:nth-child(2){animation-delay:.1s}#home>:nth-child(3){animation-delay:.2s}#home>:nth-child(4){animation-delay:.3s}#home>:nth-child(5){animation-delay:.4s}
+h1{display:flex;flex-direction:column;align-items:flex-start}
+.big{font-size:clamp(68px,14vw,240px);color:var(--yel);-webkit-text-stroke:3px var(--ink);text-shadow:8px 8px 0 var(--red);line-height:.8}
+.amp{font-size:clamp(48px,10vw,140px);line-height:.85;color:var(--cr);transform:rotate(-4deg);margin:-.22em 0 0 .6em;text-shadow:4px 4px 0 var(--ink)}
+.lead{max-width:34ch;font-size:clamp(18px,2.4vw,24px);font-weight:500}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.chip{border:3px solid var(--ink);background:var(--cr);color:var(--ink);padding:3px 14px;border-radius:999px;font-weight:700;font-size:15px}.chip:nth-child(odd){transform:rotate(-2deg);background:var(--yel)}
+.stk{position:absolute!important;right:5vw;top:6%;width:clamp(100px,13vw,180px);aspect-ratio:1;border-radius:50%;background:var(--org);color:var(--ink);border:3px solid var(--ink);box-shadow:var(--sh);display:grid;place-content:center;text-align:center;transform:rotate(10deg);font-size:clamp(20px,2.4vw,32px);padding:10px}
+.mq{background:var(--org);border-bottom:3px solid var(--ink);overflow:hidden;white-space:nowrap;font-size:30px;padding:8px 0}
+.mq div{display:inline-block;animation:mq 40s linear infinite}.mq b{color:var(--cr);margin:0 18px;font-weight:400}@keyframes mq{to{transform:translateX(-50%)}}
+.s{padding:clamp(56px,9vw,110px) 4vw;border-bottom:3px solid var(--ink)}.w{max-width:1150px;margin:auto}
+.k{position:relative;z-index:2;font-size:clamp(36px,5vw,60px);line-height:.9;margin-bottom:.12em;color:var(--red)}h2{position:relative;z-index:1;font-size:clamp(56px,9vw,112px);margin-bottom:28px}
+.dk{background:var(--navy);color:var(--cr)}.dk .k,#contact .k{color:var(--yel)}
+#about{background:radial-gradient(rgba(21,21,19,.13) 1.3px,transparent 1.7px) 0 0/14px 14px,var(--bg)}
+.ab{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}.ab p+p{margin-top:14px}.ab p{max-width:58ch}
+.card{background:var(--cr);border:3px solid var(--ink);border-radius:8px;box-shadow:var(--sh);padding:22px 24px;color:var(--ink)}
+.card dt{font-weight:700;color:var(--red)}.card dd{margin:0 0 12px}.card dd:last-child{margin:0}
+.wd{font-size:clamp(34px,5vw,54px);margin:10px 0 18px}.wd .sc{font-size:.6em;color:var(--red);margin-right:8px}
+.hs{overflow-x:auto;padding:12px 4vw 34px;scrollbar-width:none;cursor:grab;user-select:none}.hs.dg{cursor:grabbing}.hs::-webkit-scrollbar{display:none}
+.hc{display:flex;gap:26px;width:max-content}
+.fr{width:min(76vw,340px);background:var(--cr);color:var(--ink);border:3px solid var(--ink);box-shadow:var(--sh);padding:10px 10px 12px;border-radius:6px}
+.fr:nth-child(odd){transform:rotate(-1.5deg)}.fr:nth-child(even){transform:rotate(1.5deg) translateY(12px)}.fr{transition:transform .6s var(--e)}.fr:hover{transform:translateY(-6px)}
+.fr img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:3px solid var(--ink);-webkit-user-drag:none;filter:saturate(1.15) contrast(1.05)}
+.fr p{font-size:26px;margin-top:6px;color:var(--red);line-height:1.1}
+.fr.end{background:var(--yel);display:grid;place-content:center;gap:12px;text-align:center;padding:24px}
+.arr{display:flex;gap:12px;margin-top:6px}
+.tb{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tb button{font:700 15px 'DM Sans',sans-serif;padding:8px 18px;border:3px solid var(--ink);border-radius:999px;background:var(--cr);color:var(--ink);cursor:pointer}
+.tb button[aria-selected=true]{background:var(--red);color:var(--cr);box-shadow:3px 3px 0 var(--ink)}
+.mc{background:var(--cr);border:3px solid var(--ink);box-shadow:var(--sh);border-radius:8px;padding-bottom:14px;overflow:hidden;max-width:780px}
+.mc h3{background:var(--red);color:var(--cr);font-size:48px;padding:8px 22px;border-bottom:3px solid var(--ink);margin-bottom:8px;font-weight:400;letter-spacing:.04em}
+.mr{display:flex;align-items:baseline;gap:10px;padding:8px 22px;font-weight:500}.mr i{flex:1;border-bottom:2px dotted rgba(21,21,19,.5);transform:translateY(-4px)}
+.mr b{min-width:66px;text-align:right}.mr.h{font-weight:700;color:var(--red)}.mr.h i{border:0}
+.note{margin-top:18px;max-width:780px;font-weight:500}
+#play{background:radial-gradient(rgba(21,21,19,.2) 1.3px,transparent 1.7px) 0 0/12px 12px,var(--yel)}
+.gp{display:none}.gp.on{display:block;animation:rise .6s var(--e)}
+.gi{display:grid;justify-items:center;gap:14px;max-width:520px;margin:auto}.st{font-weight:700;min-height:1.6em;text-align:center}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.ttt,.g2,.ck{user-select:none;-webkit-tap-highlight-color:transparent}.ttt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:min(86vw,330px)}
+.ttt button{aspect-ratio:1;font:400 clamp(52px,14vw,76px) 'Bebas Neue';border:3px solid var(--ink);border-radius:10px;background:var(--cr);cursor:pointer}.ttt .X{color:var(--red)}.ttt .O{color:var(--navy)}.ttt button:hover:not(.X):not(.O){background:var(--yel)}
+.g2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:min(86vw,370px);background:var(--ink);padding:8px;border-radius:10px;touch-action:none}
+.g2 div{aspect-ratio:1;display:grid;place-content:center;font:400 clamp(24px,7vw,38px) 'Bebas Neue';background:rgba(255,250,186,.18);border-radius:6px}
+.ck{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));width:min(88vw,420px);border:3px solid var(--ink)}
+.ck button{position:relative;min-width:0;aspect-ratio:1;border:0;padding:0;background:var(--cr);cursor:pointer}.ck .d{background:var(--plum)}
+.ck .sl{box-shadow:inset 0 0 0 4px var(--yel)}.ck .ds::after{content:"";position:absolute;inset:34%;border-radius:50%;background:var(--org)}
+.pc{position:absolute;inset:11%;border-radius:50%;border:3px solid var(--cr);display:grid;place-content:center;color:var(--yel);font-size:clamp(12px,3.6vw,22px);line-height:1}
+.pc.r{background:var(--red)}.pc.b{background:var(--ink)}
+#cv{width:min(88vw,480px);height:auto;border:3px solid var(--ink);border-radius:8px;background:var(--plum);touch-action:none;box-shadow:var(--sh)}
+#contact{background:var(--plum);color:var(--cr)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:40px}.cg .card ul{list-style:none;padding:0;columns:2}.cg li{margin-bottom:6px;font-weight:500}
+.sv li::before{content:"✓ ";color:var(--red);font-weight:700}
+footer{background:var(--ink);color:var(--cr);padding:22px 4vw 110px;font-size:15px}
+@media(min-width:801px){.lead{max-width:48ch;font-size:clamp(16px,1.65vw,22px)}}@media(max-width:800px){#home{aspect-ratio:auto;min-height:100svh;padding:9vh 6vw 11vh;gap:22px}.big{font-size:clamp(110px,26vw,300px)}.amp{font-size:clamp(60px,14vw,160px)}.ab,.cg{grid-template-columns:1fr}.stk{display:none}.ab{gap:32px}.cg{gap:28px}}@media(max-width:520px){.card{padding:18px}.mr{padding:8px 14px;gap:6px}.mr b{min-width:56px}.mc h3{font-size:38px;padding:6px 14px}.cg .card ul{columns:1}.logo{font-size:26px}.logo span{font-size:24px}.bar{padding:6px 8px 6px 14px;gap:12px}}@media(max-height:520px){#home{min-height:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+:root{--hero:url("https://lh3.googleusercontent.com/d/18tgHIcZAPP2jrSvnJw7YG3-IsgNU1zJy=w1200")}
+</style>
+</head>
+<body>
+<div class="dock"><nav class="pop" id="nv" aria-label="Main"><a href="#home">Home</a><a href="#about">About Us</a><a href="#gallery">Gallery</a><a href="#menu">Menu</a><a href="#play">Play</a><a href="#contact">Contact</a></nav>
+<div class="bar"><a class="logo bn" href="#home">ADDA <span class="sc">&amp; Golpo</span></a><button class="hb" id="hb" aria-expanded="false" aria-controls="nv" aria-label="Open menu"><span></span><span></span><span></span></button></div></div>
+
+<main>
+<section id="home">
+<div class="stk bn">Inside<br>TRTC<br>Bus Stand</div>
+<h1><span class="bn big">ADDA</span><span class="sc amp">&amp; Golpo</span></h1>
+<p class="lead">Authentic Bengali food, Chinese favourites and fast-food fixes, served in the middle of Krishna Nagar, Agartala.</p>
+<div class="row"><a class="btn r" href="#menu">See the menu</a><a class="btn c" href="#play">Play while you wait</a></div>
+<div class="row" aria-label="Services"><span class="chip">Lunch</span><span class="chip">Dinner</span><span class="chip">Indoor seating</span><span class="chip">Takeaway</span><span class="chip">Home delivery</span></div>
+</section>
+<div class="mq bn" aria-hidden="true"><div id="mq"><span>Biryani</span><b>★</b><span>Chicken Kosha</span><b>★</b><span>Fry Momo</span><b>★</b><span>Egg Chicken Roll</span><b>★</b><span>Chowmein</span><b>★</b><span>Paneer Butter Masala</span><b>★</b><span>Chicken 65</span><b>★</b><span>Lachha Paratha</span><b>★</b></div></div>
+
+<section class="s" id="about"><div class="w ab">
+<div><p class="sc k">where the stories start</p><h2 class="bn">About us</h2>
+<p>In Bengal, an <i>adda</i> is a conversation with no end time, and a <i>golpo</i> is the story that comes out of it. We built a kitchen around both, inside the TRTC Bus Stand at Krishna Nagar.</p>
+<p>Whether you’re catching a bus or just catching up, there’s a table and a hot plate waiting. We cook Bengali gravies like kosha, kadai and vorta, right next to the Chinese and fast-food favourites Agartala loves: chowmein, momo, rolls and crispy wings.</p></div>
+<div><div class="card"><p class="wd bn"><span class="sc bg">আড্ডা</span>Adda, গল্প Golpo</p>
+<dl><dt>Cuisine</dt><dd>Bengali, Chinese, Fast food</dd><dt>Meals</dt><dd>Lunch and dinner</dd><dt>Ways to eat</dt><dd>Indoor seating, takeaway, home delivery</dd><dt>Find us</dt><dd>Inside TRTC Bus Stand, Krishna Nagar, Agartala, Tripura</dd></dl></div></div>
+</div></section>
+
+<section class="s dk" id="gallery"><div class="w"><p class="sc k">fresh off the tawa</p><h2 class="bn">Gallery</h2>
+<p>Drag, swipe or use the arrows to browse the plates.</p></div>
+<div class="hs" id="hs" tabindex="0" aria-label="Photo gallery"><div class="hc">
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1J_nJf-00JR-B5CyDEeaNH2iublxeXgqx=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/13QK3-WHly_OsLSlkxnC703KpgJRK7_2Y=w1200" alt="Adda &amp; Golpo restaurant interior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/13QK3-WHly_OsLSlkxnC703KpgJRK7_2Y=w1200" alt="Adda &amp; Golpo restaurant interior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1FBHHuYWFnmaQylBUqsnCLL4PE9rWjjmg=w1200" alt="Adda &amp; Golpo restaurant interior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1tRAMCaJVyJftL5dCHjBvBK4kmUU0ZSih=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/18tgHIcZAPP2jrSvnJw7YG3-IsgNU1zJy=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/11NZWw8XTMfPsY884Sl48Fni8EKuI7B31=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1UXSCclxmbsr2K2uMr4dAnx2KO409IH5k=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1pOPTwBa1wnE876tez3QydkQq2ejZ1pIo=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1fHraP1BD3JyShWG5FwgyoWrfS7JJVkIQ=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1PTvFBGdRSOMJoXxa9k4K5FrhWsqOBki6=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+<figure class="fr"><img src="https://lh3.googleusercontent.com/d/1MuK9QwhmZeNlahvdXJnitP5qv4JlVeOx=w1200" alt="Adda &amp; Golpo restaurant exterior."></figure>
+
+</div></div>
+<div class="w arr"><button class="btn c" id="pv" aria-label="Scroll gallery left">Back</button><button class="btn c" id="nx" aria-label="Scroll gallery right">Next</button></div>
+</section>
+
+<section class="s" id="menu"><div class="w"><p class="sc k">chai, golpo and gorom khabar</p><h2 class="bn">The menu</h2>
+<div class="tb" id="mt" role="tablist" aria-label="Menu categories"></div><div class="mc" id="mp" role="tabpanel"></div>
+<p class="note">Lachha Paratha and Tandoori Roti are also available. Ask at the counter for today’s price.</p></div></section>
+
+<section class="s" id="play"><div class="w"><p class="sc k">waiting for the bus? play while we cook</p><h2 class="bn">Adda zone</h2>
+<div class="tb" id="gt" role="tablist" aria-label="Games"><button role="tab" aria-selected="true" data-g="chk">Checkers</button><button role="tab" aria-selected="false" data-g="ttt">Tic-tac-toe</button><button role="tab" aria-selected="false" data-g="g2048">2048</button><button role="tab" aria-selected="false" data-g="pong">Ping pong</button></div>
+<div class="gp" id="ttt"><div class="gi"><div class="st" aria-live="polite"></div><div class="ttt bd"></div><div class="ctl"><button class="btn rs">New game</button></div></div></div>
+<div class="gp" id="g2048"><div class="gi"><div class="st" aria-live="polite"></div><div class="g2 bd" tabindex="0" aria-label="2048 board. Use arrow keys."></div><div class="ctl"><button class="btn c" data-d="0" aria-label="Left">Left</button><button class="btn c" data-d="1" aria-label="Up">Up</button><button class="btn c" data-d="3" aria-label="Down">Down</button><button class="btn c" data-d="2" aria-label="Right">Right</button><button class="btn rs">New game</button></div><p>Use the arrow keys, the buttons or swipe on the board. Join equal tiles to reach 2048.</p></div></div>
+<div class="gp on" id="chk"><div class="gi"><div class="st" aria-live="polite"></div><div class="ck bd"></div><div class="ctl"><button class="btn rs">New game</button></div><p>You play red. Jumps are forced. Reach the far row to crown a king.</p></div></div>
+<div class="gp" id="pong"><div class="gi"><div class="st" aria-live="polite"></div><canvas id="cv" width="480" height="300" tabindex="0" aria-label="Ping pong court"></canvas><div class="ctl"><button class="btn rs">Start</button></div><p>First to 7 wins. Move the mouse or drag a finger over the court, or use the up and down keys (W and S also work).</p></div></div>
+</div></section>
+
+<section class="s" id="contact"><div class="w"><p class="sc k">come say hello</p><h2 class="bn">Contact</h2>
+<div class="cg"><div class="card"><p class="wd bn">Inside TRTC Bus Stand</p><p>Krishna Nagar, Agartala, Tripura. Walk into the bus stand and look for the Adda &amp; Golpo board.</p>
+<div class="row" style="margin-top:18px"><a class="btn r" href="https://www.google.com/maps/search/?api=1&amp;query=TRTC+Bus+Stand+Krishna+Nagar+Agartala+Tripura" target="_blank" rel="noopener">Open in Maps</a></div></div>
+<div><div class="card"><p class="wd bn" style="margin-top:0">Order and follow</p><ul class="sv"><li>Lunch</li><li>Dinner</li><li>Indoor seating</li><li>Takeaway</li><li>Home delivery</li></ul>
+<div class="row" style="margin-top:16px"><a class="btn o" href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a><a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a class="btn c" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></div></div></div></div>
+</div></section>
+</main>
+<footer>© 2026 Adda &amp; Golpo. Inside TRTC Bus Stand, Krishna Nagar, Agartala, Tripura.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let L,H;
+try{if(!calm){L=new Lenis({duration:1.2});H=new Lenis({wrapper:$('#hs'),content:$('.hc'),orientation:'horizontal',gestureOrientation:'horizontal',lerp:.1});
+const tick=t=>{L.raf(t);H.raf(t);requestAnimationFrame(tick)};requestAnimationFrame(tick)}}catch(e){L=H=null}
+const hb=$('#hb'),nv=$('#nv'),tog=o=>{nv.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Close menu':'Open menu')};
+hb.onclick=()=>tog(!nv.classList.contains('open'));addEventListener('keydown',e=>{if(e.key=='Escape')tog(false)});document.addEventListener('click',e=>{if(!e.target.closest('.dock'))tog(false)});
+$$('a[href^="#"]').forEach(a=>a.onclick=e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();tog(false);L?L.scrollTo(t,{duration:1.2}):t.scrollIntoView({behavior:calm?'auto':'smooth'})});
+const so=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&$$('.pop a').forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))),{rootMargin:'-45% 0px -50% 0px'});$$('main section').forEach(s=>so.observe(s));
+if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});$$('.k,.s h2,.ab>div,.cg>*,.tb,.mc,.hs').forEach(el=>{el.classList.add('rv');io.observe(el)})}
+const hs=$('#hs'),go=d=>H?H.scrollTo(H.scroll+d,{duration:.6}):hs.scrollBy({left:d,behavior:'smooth'});
+$('#pv').onclick=()=>go(-360);$('#nx').onclick=()=>go(360);
+let dg=0,sx=0,s0=0;hs.addEventListener('pointerdown',e=>{if(e.pointerType=='mouse'){dg=1;sx=e.clientX;s0=H?H.scroll:hs.scrollLeft;hs.classList.add('dg')}});
+addEventListener('pointermove',e=>{if(dg){const v=s0-(e.clientX-sx);H?H.scrollTo(v,{immediate:true}):hs.scrollLeft=v}});
+addEventListener('pointerup',()=>{dg=0;hs.classList.remove('dg')});
+$('#mq').innerHTML+=$('#mq').innerHTML;
+
+const M=[['Rice',['Half','Full'],[['Biryani',100,150],['Chicken Fried Rice',90,150],['Veg Fried Rice',70,100],['Egg Fried Rice',80,130]]],
+['Noodles',['Half','Full'],[['Veg Chowmein',40,80],['Chicken Chowmein',70,140],['Mix Chowmein',70,140],['Egg Chowmein',60,100]]],
+['Indian gravy',[],[['Chicken Kosha (6 pc)',150],['Chicken Handy (6 pc)',160],['Chicken Do Parata',160],['Chicken Kadai',160],['Chicken Vorta',180],['Chicken Tikka Butter Masala',180]]],
+['Veg gravy',[],[['Paneer Butter Masala',160],['Paneer Do Peyaja',180],['Paneer Kadai Handi',180],['Paneer Tikka Butter Masala',180]]],
+['Chinese gravy',[],[['Chilli Chicken Dry (Gravy)','160+20'],['Chicken 65 Dry (Gravy)','160+20']]],
+['Roll',[],[['Egg Roll',40],['Egg Chicken Roll',60],['Paneer Roll',60],['Double Egg Roll',50],['Double Egg Chicken Roll',80]]],
+['Momo',['Half','Full'],[['Momo',50,100],['Fry Momo',60,120]]],
+['Snacks',[],[['Leg Fry (1 pc)',60],['Lollipop',30],['Chicken Pokora',20],['Crispy Wings (6 pc)',100],['Chicken Spring Roll',60],['Chicken Fry Kabab (6 pc)',100]]]];
+const mt=$('#mt'),mp=$('#mp');
+function show(i){$$('button',mt).forEach((b,j)=>b.setAttribute('aria-selected',i==j));const[t,h,it]=M[i];mp.classList.remove('sw');void mp.offsetWidth;mp.classList.add('sw');
+mp.innerHTML='<h3 class="bn">'+t+'</h3>'+(h.length?'<div class="mr h"><span>&nbsp;</span><i></i>'+h.map(x=>'<b>'+x+'</b>').join('')+'</div>':'')+it.map(r=>'<div class="mr"><span>'+r[0]+'</span><i></i>'+r.slice(1).map(x=>'<b>₹'+x+'</b>').join('')+'</div>').join('')}
+M.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c[0];b.setAttribute('role','tab');b.onclick=()=>show(i);mt.append(b)});show(0);
+
+const pong={stop(){}};
+$$('#gt button').forEach(b=>b.onclick=()=>{$$('#gt button').forEach(x=>x.setAttribute('aria-selected',x==b));$$('.gp').forEach(p=>p.classList.toggle('on',p.id==b.dataset.g));pong.stop()});
+
+(()=>{const p=$('#ttt'),bd=$('.bd',p),st=$('.st',p);let b,done;
+const Ls=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]],w=m=>Ls.find(l=>l.every(i=>b[i]==m));
+const hole=m=>{for(const l of Ls){const v=l.map(i=>b[i]);if(v.filter(x=>x==m).length==2&&v.includes(''))return l[v.indexOf('')]}return -1};
+const end=()=>{const x=w('X'),o=w('O');if(x||o){done=1;st.textContent=x?'You win!':'Golpo wins this round.'}else if(!b.includes('')){done=1;st.textContent='A draw. Play again?'}return done};
+const draw=()=>bd.innerHTML=b.map((v,i)=>`<button class="${v}" data-i="${i}" aria-label="Cell ${i+1}: ${v||'empty'}">${v}</button>`).join('');
+bd.onclick=e=>{const i=e.target.dataset.i;if(done||i==null||b[i])return;b[i]='X';if(!end()){let m=hole('O');if(m<0)m=hole('X');if(m<0)m=b[4]?[0,1,2,3,5,6,7,8].filter(k=>!b[k]).sort(()=>Math.random()-.5)[0]:4;b[m]='O';end()}draw()};
+const init=()=>{b=Array(9).fill('');done=0;st.textContent='Your turn. You are X.';draw()};$('.rs',p).onclick=init;init()})();
+
+(()=>{const p=$('#g2048'),bd=$('.bd',p),st=$('.st',p);let g,sc;const P=['#FFFABA','#FFCE0A','#EC6705','#D80000','#2C133E','#1E2069'];
+const add=()=>{const e=[];g.forEach((v,i)=>v||e.push(i));if(e.length)g[e[Math.random()*e.length|0]]=Math.random()<.9?2:4};
+const over=()=>!g.includes(0)&&!g.some((v,i)=>(i%4<3&&v==g[i+1])||(i<12&&v==g[i+4]));
+function draw(){bd.innerHTML=g.map(v=>{const k=v?Math.log2(v)-1:0;return `<div style="${v?`background:${P[k%6]};color:${k%6>2?'#FFFABA':'#151513'}`:''}">${v||''}</div>`}).join('');st.textContent='Score '+sc+(over()?'. No moves left!':g.includes(2048)?'. You reached 2048!':'')}
+function mv(d){let moved=0;for(let r=0;r<4;r++){const ix=[0,1,2,3].map(k=>d==0?r*4+k:d==2?r*4+3-k:d==1?k*4+r:(3-k)*4+r),v=ix.map(i=>g[i]).filter(x=>x),o=[];
+for(let i=0;i<v.length;i++){if(v[i]==v[i+1]){o.push(v[i]*2);sc+=v[i]*2;i++}else o.push(v[i])}while(o.length<4)o.push(0);ix.forEach((i,k)=>{if(g[i]!=o[k])moved=1;g[i]=o[k]})}
+if(moved)add();draw()}
+addEventListener('keydown',e=>{const d=['ArrowLeft','ArrowUp','ArrowRight','ArrowDown'].indexOf(e.key);if(d<0||!p.classList.contains('on'))return;const r=bd.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;e.preventDefault();mv(d)});
+$$('[data-d]',p).forEach(b=>b.onclick=()=>mv(+b.dataset.d));
+let tx,ty;bd.ontouchstart=e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY};
+bd.ontouchend=e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.max(Math.abs(dx),Math.abs(dy))>24)mv(Math.abs(dx)>Math.abs(dy)?(dx<0?0:2):(dy<0?1:3))};
+const init=()=>{g=Array(16).fill(0);sc=0;add();add();draw()};$('.rs',p).onclick=init;init()})();
+
+(()=>{const p=$('#chk'),bd=$('.bd',p),st=$('.st',p);let b,sel,turn,chain;
+const own=(c,s)=>c&&c.toLowerCase()==s,ok=(r,c)=>r>=0&&r<8&&c>=0&&c<8;
+const mv=(r,c)=>{const q=b[r][c],k=q<'a',s=q.toLowerCase(),o=[];for(const dr of k?[-1,1]:[s=='r'?-1:1])for(const dc of[-1,1]){const r1=r+dr,c1=c+dc;if(!ok(r1,c1))continue;
+if(!b[r1][c1])o.push([r1,c1]);else if(own(b[r1][c1],s=='r'?'b':'r')&&ok(r1+dr,c1+dc)&&!b[r1+dr][c1+dc])o.push([r1+dr,c1+dc,r1,c1])}return o};
+const all=s=>{const a=[];b.forEach((row,r)=>row.forEach((q,c)=>{if(own(q,s))mv(r,c).forEach(m=>a.push([r,c,...m]))}));const j=a.filter(m=>m.length>4);return j.length?j:a};
+function go(m,s){const[r,c,r2,c2,rc,cc]=m;b[r2][c2]=b[r][c];b[r][c]='';if(rc!=null)b[rc][cc]='';if(r2==(s=='r'?0:7))b[r2][c2]=b[r2][c2].toUpperCase();return rc!=null&&mv(r2,c2).some(x=>x.length>2)}
+function draw(){const ds=sel?all('r').filter(m=>m[0]==sel[0]&&m[1]==sel[1]):[];
+bd.innerHTML=b.map((row,r)=>row.map((q,c)=>`<button class="${(r+c)%2?'d':''} ${sel&&sel[0]==r&&sel[1]==c?'sl':''} ${ds.some(m=>m[2]==r&&m[3]==c)?'ds':''}" data-i="${r*8+c}" aria-label="Row ${r+1} column ${c+1} ${q||'empty'}">${q?`<span class="pc ${q.toLowerCase()}">${q<'a'?'♛':''}</span>`:''}</button>`).join('')).join('');
+const pr=all('r').length,ab=all('b').length;st.textContent=!ab?'You win!':!pr?'Golpo wins.':turn=='r'?(all('r').some(m=>m.length>4)?'Your move. You must jump!':'Your move. You are red.'):'Golpo is thinking…'}
+function ai(){let a=all('b');if(!a.length)return draw();let m=a[Math.random()*a.length|0],more=go(m,'b');while(more){const n=mv(m[2],m[3]).find(x=>x.length>2);m=[m[2],m[3],...n];more=go(m,'b')}turn='r';draw()}
+bd.onclick=e=>{const i=e.target.closest('button')?.dataset.i;if(i==null||turn!='r')return;const r=i>>3,c=i&7;
+if(own(b[r][c],'r')&&!chain){sel=[r,c];return draw()}
+const m=sel&&all('r').find(x=>x[0]==sel[0]&&x[1]==sel[1]&&x[2]==r&&x[3]==c);if(!m)return;
+if(go(m,'r')){sel=[r,c];chain=1;return draw()}sel=null;chain=0;turn='b';draw();setTimeout(ai,500)};
+const init=()=>{b=Array.from({length:8},(_,r)=>Array.from({length:8},(_,c)=>(r+c)%2?(r<3?'b':r>4?'r':''):''));sel=null;chain=0;turn='r';draw()};$('.rs',p).onclick=init;init()})();
+
+(()=>{const p=$('#pong'),cv=$('#cv'),x=cv.getContext('2d'),st=$('.st',p),W=480,H=300,R=60;let py,ay,bx,by,vx,vy,ps,as,run=0;
+const rst=d=>{bx=W/2;by=H/2;vx=4*d;vy=Math.random()*4-2},cl=v=>Math.max(0,Math.min(H-R,v));
+function draw(){x.fillStyle='#2C133E';x.fillRect(0,0,W,H);x.fillStyle='rgba(255,250,186,.4)';for(let y=0;y<H;y+=20)x.fillRect(W/2-2,y,4,10);
+x.font='56px "Bebas Neue",Impact';x.textAlign='center';x.fillStyle='#EC6705';x.fillText(ps,W/2-60,56);x.fillText(as,W/2+60,56);
+x.fillStyle='#FFCE0A';x.fillRect(10,py,10,R);x.fillStyle='#D80000';x.fillRect(W-20,ay,10,R);x.fillStyle='#FFFABA';x.beginPath();x.arc(bx,by,7,0,7);x.fill()}
+function step(){bx+=vx;by+=vy;if(by<7||by>H-7)vy*=-1;ay=cl(ay+Math.max(-3.4,Math.min(3.4,by-R/2-ay)));
+if(vx<0&&bx<27&&bx>12&&by>py&&by<py+R){vx=Math.min(9,-vx*1.06);vy+=(by-py-R/2)/9}
+if(vx>0&&bx>W-27&&bx<W-12&&by>ay&&by<ay+R){vx=Math.max(-9,-vx*1.06);vy+=(by-ay-R/2)/9}
+if(bx<0){as++;rst(1)}if(bx>W){ps++;rst(-1)}
+if(ps==7||as==7){run=0;st.textContent=ps==7?'You win '+ps+'–'+as+'!':'Golpo wins '+as+'–'+ps+'.'}}
+let raf,vis=true;function loop(){if(run&&vis){step();draw();raf=requestAnimationFrame(loop)}}
+const aim=y=>{const r=cv.getBoundingClientRect();py=cl((y-r.top)*H/r.height-R/2)};
+cv.onpointermove=e=>aim(e.clientY);cv.onpointerdown=e=>{aim(e.clientY);if(!run)init()};
+addEventListener('keydown',e=>{const k=e.key;if(!run||!vis||!p.classList.contains('on')||!['ArrowUp','ArrowDown','w','s'].includes(k))return;e.preventDefault();py=cl(py+(k=='ArrowUp'||k=='w'?-26:26))});
+const init=()=>{cancelAnimationFrame(raf);py=ay=H/2-R/2;ps=as=0;rst(1);run=1;st.textContent='First to 7 wins.';loop()};
+$('.rs',p).onclick=()=>{run=0;init()};pong.stop=()=>run=0;
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&run){cancelAnimationFrame(raf);loop()}}).observe(cv);
+py=ay=H/2-R/2;ps=as=0;rst(1);draw();st.textContent='Press Start or tap the court to serve.'})();
+</script></body></html>
